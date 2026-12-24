@@ -17,7 +17,6 @@ An open reference overview explaining why traditional OAuth/IAM models fall shor
 ## Related Resources & Domain Assets
 - [AgentNativeAuth.com](https://agentnativeauth.com) — Category overview for AI agent authentication and zero-trust agentic identity.
 - [TrustedTensor.com](https://trustedtensor.com) — Concepts around AI security, model integrity, and confidential computing.
-- [ProtocolRails.com](https://protocolrails.com) — Infrastructure rails for autonomous protocols and programmable systems.
 - [MolecularOS.com](https://molecularos.com) — Operating system layer concepts for AI-driven biotech and discovery.
 - [OryntLabs.com](https://oryntlabs.com) — Applied AI research and frontier engineering concepts.
 
